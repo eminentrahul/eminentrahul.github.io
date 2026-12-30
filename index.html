@@ -550,6 +550,11 @@
   }
   .repo-pills a:hover{border-color:var(--ink);transform:translateY(-2px)}
   .repo-pills a .arr{color:var(--muted);font-size:13px}
+  .sub-head{font-size:21px;margin:8px 0 18px;font-weight:800;letter-spacing:-.01em}
+  .sub-head:not(:first-of-type){margin-top:44px}
+  .pc-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 22px}
+  .pc-links .pc-link{margin-top:0}
+  .pc-link.secondary{color:var(--muted)}
 
   /* skills */
   .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
@@ -813,9 +818,63 @@
       <div class="sec-head reveal">
         <p class="kicker">Projects</p>
         <h2>Featured work</h2>
-        <p>Recent Swift projects from my GitHub — every card links straight to the repository.</p>
+        <p>Live websites first — open them right from here — then recent Swift projects from my GitHub.</p>
       </div>
 
+      <h3 class="sub-head reveal">🌐 Live on GitHub Pages</h3>
+      <div class="cards">
+        <article class="project-card reveal">
+          <div class="pc-top"><span class="pc-tile t-orange" aria-hidden="true">J</span>
+            <div><h3>🎓 JEEPathshala</h3><p class="pc-meta">Live site · GitHub Pages</p></div></div>
+          <p class="pc-desc">Free one-stop IIT JEE preparation for every student — 61-chapter PCM syllabus map, Hinglish concepts, 6 interactive simulations, 199 original JEE-style questions, a full 75-question Main-pattern mock, revision, planner &amp; analytics. No sign-up; progress saved on your device.</p>
+          <div class="pc-links">
+            <a class="pc-link" href="https://eminentrahul.github.io/jeepathshala/" target="_blank" rel="noopener">Open live site <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="pc-link secondary" href="https://github.com/eminentrahul/jeepathshala" target="_blank" rel="noopener">Code <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="pc-top"><span class="pc-tile t-violet" aria-hidden="true">✦</span>
+            <div><h3>🪐 Celestial Universe</h3><p class="pc-meta">Live site · GitHub Pages</p></div></div>
+          <p class="pc-desc">Super futuristic full-astronomical website — 3D galaxy with warp drive, planets, galaxies, black holes, constellations &amp; cosmology, ambient sound + narrated guided tour, and a live NASA / ISRO / ESA agency feed.</p>
+          <div class="pc-links">
+            <a class="pc-link" href="https://eminentrahul.github.io/celestial-universe/" target="_blank" rel="noopener">Open live site <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="pc-link secondary" href="https://github.com/eminentrahul/celestial-universe" target="_blank" rel="noopener">Code <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-delay="1">
+          <div class="pc-top"><span class="pc-tile t-green" aria-hidden="true">A</span>
+            <div><h3>📚 AlgoPathshala</h3><p class="pc-meta">Live site · GitHub Pages</p></div></div>
+          <p class="pc-desc">Learn DSA in your own language — 19 concepts with interactive animations, Listen / Watch / Read, levelled coding tests, badges &amp; PDF certificates.</p>
+          <div class="pc-links">
+            <a class="pc-link" href="https://eminentrahul.github.io/algopathshala/" target="_blank" rel="noopener">Open live site <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="pc-link secondary" href="https://github.com/eminentrahul/algopathshala" target="_blank" rel="noopener">Code <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="pc-top"><span class="pc-tile t-blue" aria-hidden="true">MD</span>
+            <div><h3>📄 MD → PDF Converter</h3><p class="pc-meta">Live site · GitHub Pages</p></div></div>
+          <p class="pc-desc">Convert Markdown files to beautifully formatted PDF — free, instant, private, runs entirely in your browser.</p>
+          <div class="pc-links">
+            <a class="pc-link" href="https://eminentrahul.github.io/md-to-pdf-converter/" target="_blank" rel="noopener">Open live site <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="pc-link secondary" href="https://github.com/eminentrahul/md-to-pdf-converter" target="_blank" rel="noopener">Code <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-delay="1">
+          <div class="pc-top"><span class="pc-tile t-amber" aria-hidden="true">M</span>
+            <div><h3>🕹️ Mini Games Arcade</h3><p class="pc-meta">Live site · GitHub Pages</p></div></div>
+          <p class="pc-desc">Six mini games &amp; tools in one arcade — Quick Math, Pong, Rock Paper Scissors Lizard Spock, calculator, countdown timer and bookmark keeper.</p>
+          <div class="pc-links">
+            <a class="pc-link" href="https://eminentrahul.github.io/mini-games-arcade/" target="_blank" rel="noopener">Open live site <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="pc-link secondary" href="https://github.com/eminentrahul/mini-games-arcade" target="_blank" rel="noopener">Code <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="sub-head reveal">📱 iOS &amp; Swift projects</h3>
       <div class="cards">
         <article class="project-card reveal">
           <div class="pc-top"><span class="pc-tile t-orange" aria-hidden="true">K</span>
