@@ -555,6 +555,8 @@
   .pc-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 22px}
   .pc-links .pc-link{margin-top:0}
   .pc-link.secondary{color:var(--muted)}
+  .cards.equal .project-card:first-child{grid-column:span 1}
+  @media (max-width:720px){.cards.equal .project-card:first-child{grid-column:span 1}}
 
   /* skills */
   .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
@@ -870,6 +872,29 @@
           <div class="pc-links">
             <a class="pc-link" href="https://eminentrahul.github.io/mini-games-arcade/" target="_blank" rel="noopener">Open live site <span class="arr" aria-hidden="true">↗</span></a>
             <a class="pc-link secondary" href="https://github.com/eminentrahul/mini-games-arcade" target="_blank" rel="noopener">Code <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="sub-head reveal">🚀 More featured builds</h3>
+      <div class="cards equal">
+        <article class="project-card reveal">
+          <div class="pc-top"><span class="pc-tile t-blue" aria-hidden="true">📊</span>
+            <div><h3>📊 ChartGallery</h3><p class="pc-meta">iOS app · SwiftUI · iOS 17+</p></div></div>
+          <p class="pc-desc">30 chart &amp; graph types in one app — trading candlesticks, data-science plots, business funnels — plus a live Chart Playground to edit data and copy generated Swift Charts code.</p>
+          <div class="pc-links">
+            <a class="pc-link" href="https://github.com/eminentrahul/ChartGallery-iOS#-screenshots" target="_blank" rel="noopener">Screenshots <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="pc-link secondary" href="https://github.com/eminentrahul/ChartGallery-iOS" target="_blank" rel="noopener">Code <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-delay="1">
+          <div class="pc-top"><span class="pc-tile t-orange" aria-hidden="true">🎟️</span>
+            <div><h3>🎟️ Eventra</h3><p class="pc-meta">Live demo · Web + mobile + microservices</p></div></div>
+          <p class="pc-desc">Event management platform — Next.js web, Expo Android/iOS app, 9 Node.js microservices, with separate attendee, organizer and admin interfaces.</p>
+          <div class="pc-links">
+            <a class="pc-link" href="https://eventra-ten-ashy.vercel.app/" target="_blank" rel="noopener">Open live demo <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="pc-link secondary" href="https://github.com/eminentrahul/eventra" target="_blank" rel="noopener">Code <span class="arr" aria-hidden="true">↗</span></a>
           </div>
         </article>
       </div>
